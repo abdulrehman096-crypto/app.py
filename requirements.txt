@@ -1,5 +1,3 @@
-libgl1
-libglib2.0-0\
 streamlit
 ultralytics
 opencv-python-headless<5
