@@ -2,3 +2,4 @@ streamlit
 ultralytics
 opencv-python-headless<5
 numpy
+lap
